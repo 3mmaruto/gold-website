@@ -1,4 +1,6 @@
 import catalog from "./app/data/products.json" with { type: "json" };
+import projects from "./app/data/projects.json" with { type: "json" };
+import { projectRoutes } from "./app/lib/project-contract.js";
 
 const catalogPages = ["ar", "en"].flatMap((locale) =>
   catalog.products.filter((product) => !product.detailsPath)
@@ -35,6 +37,7 @@ export default {
     "/en/heat-pumps/",
     "/en/underfloor-heating/",
     ...catalogPages,
+    ...projectRoutes(projects),
   ],
   routeDiscovery: { mode: "initial" },
 };

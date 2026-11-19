@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://gold-group-hvac.com/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/" />
@@ -14,33 +13,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
-    <loc>https://gold-group-hvac.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
     <loc>https://gold-group-hvac.com/ar/about/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/about/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/about/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
-    <loc>https://gold-group-hvac.com/en/about/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/about/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/about/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
-    <loc>https://gold-group-hvac.com/ar/manufacturer-documents/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/manufacturer-documents/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/manufacturer-documents/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
-    <loc>https://gold-group-hvac.com/en/manufacturer-documents/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/manufacturer-documents/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/manufacturer-documents/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
@@ -50,19 +25,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
-    <loc>https://gold-group-hvac.com/en/products/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/" />
+    <loc>https://gold-group-hvac.com/ar/products/hot-water-cylinders/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/hot-water-cylinders/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/hot-water-cylinders/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
     <loc>https://gold-group-hvac.com/ar/products/r290-sk16/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/r290-sk16/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/r290-sk16/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
-    <loc>https://gold-group-hvac.com/en/products/r290-sk16/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/r290-sk16/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/r290-sk16/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
@@ -74,19 +43,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
-    <loc>https://gold-group-hvac.com/en/products/r290-sk22/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/r290-sk22/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/r290-sk22/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
     <loc>https://gold-group-hvac.com/ar/products/sk22/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/sk22/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/sk22/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
-    <loc>https://gold-group-hvac.com/en/products/sk22/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/sk22/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/sk22/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
@@ -98,19 +55,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
-    <loc>https://gold-group-hvac.com/en/products/sk30/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/sk30/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/sk30/" />
+    <loc>https://gold-group-hvac.com/ar/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/contact/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/ar/manufacturer-documents/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/manufacturer-documents/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/manufacturer-documents/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
     <loc>https://gold-group-hvac.com/ar/heat-pumps/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/heat-pumps/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/heat-pumps/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
-    <loc>https://gold-group-hvac.com/en/heat-pumps/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/heat-pumps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/heat-pumps/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
@@ -122,27 +79,21 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
-    <loc>https://gold-group-hvac.com/en/underfloor-heating/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/underfloor-heating/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/underfloor-heating/" />
+    <loc>https://gold-group-hvac.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
-    <loc>https://gold-group-hvac.com/ar/contact/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/contact/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/contact/" />
+    <loc>https://gold-group-hvac.com/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/about/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
-    <loc>https://gold-group-hvac.com/en/contact/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/contact/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/contact/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
-    <loc>https://gold-group-hvac.com/ar/products/hot-water-cylinders/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/hot-water-cylinders/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/hot-water-cylinders/" />
+    <loc>https://gold-group-hvac.com/en/products/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
@@ -152,13 +103,55 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
-    <loc>https://gold-group-hvac.com/ar/products/r290-high-temperature-series/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/r290-high-temperature-series/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/r290-high-temperature-series/" />
+    <loc>https://gold-group-hvac.com/en/products/r290-sk16/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/r290-sk16/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/r290-sk16/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
-    <loc>https://gold-group-hvac.com/en/products/r290-high-temperature-series/</loc>
+    <loc>https://gold-group-hvac.com/en/products/r290-sk22/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/r290-sk22/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/r290-sk22/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/products/sk22/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/sk22/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/sk22/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/products/sk30/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/sk30/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/sk30/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/contact/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/manufacturer-documents/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/manufacturer-documents/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/manufacturer-documents/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/heat-pumps/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/heat-pumps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/heat-pumps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/underfloor-heating/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/underfloor-heating/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/underfloor-heating/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/ar/products/r290-high-temperature-series/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/r290-high-temperature-series/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/r290-high-temperature-series/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
@@ -170,19 +163,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
-    <loc>https://gold-group-hvac.com/en/products/gold-sk-r410a-series/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/gold-sk-r410a-series/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/gold-sk-r410a-series/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
     <loc>https://gold-group-hvac.com/ar/products/r32-full-inverter-series/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/r32-full-inverter-series/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/r32-full-inverter-series/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
-    <loc>https://gold-group-hvac.com/en/products/r32-full-inverter-series/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/r32-full-inverter-series/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/r32-full-inverter-series/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
@@ -194,19 +175,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
-    <loc>https://gold-group-hvac.com/en/products/buffer-tanks/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/buffer-tanks/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/buffer-tanks/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
     <loc>https://gold-group-hvac.com/ar/products/expansion-tanks/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/expansion-tanks/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/expansion-tanks/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
-    <loc>https://gold-group-hvac.com/en/products/expansion-tanks/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/expansion-tanks/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/expansion-tanks/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
@@ -218,19 +187,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
-    <loc>https://gold-group-hvac.com/en/products/circulation-pumps/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/circulation-pumps/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/circulation-pumps/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
     <loc>https://gold-group-hvac.com/ar/products/hydronic-system-accessories/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/hydronic-system-accessories/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/hydronic-system-accessories/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
-  </url>
-  <url>
-    <loc>https://gold-group-hvac.com/en/products/hydronic-system-accessories/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/hydronic-system-accessories/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/hydronic-system-accessories/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
@@ -242,9 +199,183 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
   </url>
   <url>
+    <loc>https://gold-group-hvac.com/en/products/r290-high-temperature-series/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/r290-high-temperature-series/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/r290-high-temperature-series/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/products/gold-sk-r410a-series/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/gold-sk-r410a-series/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/gold-sk-r410a-series/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/products/r32-full-inverter-series/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/r32-full-inverter-series/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/r32-full-inverter-series/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/products/buffer-tanks/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/buffer-tanks/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/buffer-tanks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/products/expansion-tanks/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/expansion-tanks/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/expansion-tanks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/products/circulation-pumps/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/circulation-pumps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/circulation-pumps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/products/hydronic-system-accessories/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/hydronic-system-accessories/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/hydronic-system-accessories/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
     <loc>https://gold-group-hvac.com/en/products/flexible-corrugated-stainless-pipes/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/products/flexible-corrugated-stainless-pipes/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/products/flexible-corrugated-stainless-pipes/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/ar/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/ar/projects/damascus-heat-pump-rooftop/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/damascus-heat-pump-rooftop/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/damascus-heat-pump-rooftop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/damascus-heat-pump-rooftop/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/ar/projects/damascus-hot-water-system/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/damascus-hot-water-system/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/damascus-hot-water-system/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/damascus-hot-water-system/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/ar/projects/hama-al-sharia-heat-pump/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/hama-al-sharia-heat-pump/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/hama-al-sharia-heat-pump/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/hama-al-sharia-heat-pump/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/ar/projects/hama-mhardeh-heat-pump/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/hama-mhardeh-heat-pump/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/hama-mhardeh-heat-pump/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/hama-mhardeh-heat-pump/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/ar/projects/hama-al-villat-al-hamra/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/hama-al-villat-al-hamra/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/hama-al-villat-al-hamra/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/hama-al-villat-al-hamra/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/ar/projects/rural-damascus-arbin/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/rural-damascus-arbin/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/rural-damascus-arbin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/rural-damascus-arbin/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/ar/projects/damascus-outdoor-unit/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/damascus-outdoor-unit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/damascus-outdoor-unit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/damascus-outdoor-unit/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/ar/projects/rural-damascus-douma/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/rural-damascus-douma/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/rural-damascus-douma/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/rural-damascus-douma/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/ar/projects/idlib-maarat-al-naasan/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/idlib-maarat-al-naasan/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/idlib-maarat-al-naasan/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/idlib-maarat-al-naasan/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/ar/projects/sarmada-heat-pump-system/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/sarmada-heat-pump-system/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/sarmada-heat-pump-system/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/sarmada-heat-pump-system/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/projects/damascus-heat-pump-rooftop/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/damascus-heat-pump-rooftop/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/damascus-heat-pump-rooftop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/damascus-heat-pump-rooftop/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/projects/damascus-hot-water-system/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/damascus-hot-water-system/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/damascus-hot-water-system/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/damascus-hot-water-system/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/projects/hama-al-sharia-heat-pump/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/hama-al-sharia-heat-pump/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/hama-al-sharia-heat-pump/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/hama-al-sharia-heat-pump/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/projects/hama-mhardeh-heat-pump/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/hama-mhardeh-heat-pump/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/hama-mhardeh-heat-pump/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/hama-mhardeh-heat-pump/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/projects/hama-al-villat-al-hamra/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/hama-al-villat-al-hamra/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/hama-al-villat-al-hamra/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/hama-al-villat-al-hamra/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/projects/rural-damascus-arbin/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/rural-damascus-arbin/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/rural-damascus-arbin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/rural-damascus-arbin/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/projects/damascus-outdoor-unit/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/damascus-outdoor-unit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/damascus-outdoor-unit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/damascus-outdoor-unit/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/projects/rural-damascus-douma/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/rural-damascus-douma/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/rural-damascus-douma/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/rural-damascus-douma/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/projects/idlib-maarat-al-naasan/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/idlib-maarat-al-naasan/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/idlib-maarat-al-naasan/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/idlib-maarat-al-naasan/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/projects/sarmada-heat-pump-system/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/sarmada-heat-pump-system/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/sarmada-heat-pump-system/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/sarmada-heat-pump-system/" />
   </url>
 </urlset>

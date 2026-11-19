@@ -13,6 +13,7 @@
     "underfloorHeating": "Underfloor Heating",
     "about": "About Us",
     "products": "Our Products",
+    "projects": "Projects",
     "contact": "Contact Us",
     "qualityDocuments": "Quality & Documentation",
     "languageLabel": "العربية",
@@ -80,6 +81,7 @@
         ]
       },
       { "id": "lab", "label": "Gold Lab", "href": "https://lab.gold-group-hvac.com/lab?lang=en" },
+      { "id": "projects", "label": "Projects", "path": "projects/" },
       { "id": "about", "label": "About Us", "path": "about/" },
       { "id": "contact", "label": "Contact Us", "path": "contact/" }
     ]

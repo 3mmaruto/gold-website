@@ -8,6 +8,8 @@ export default [
     route("products/hot-water-cylinders", "./routes/water-cylinders.jsx"),
     route("products/:productSlug", "./routes/product-detail.jsx"),
     route("products", "./routes/products.jsx"),
+    route("projects", "./routes/projects.jsx"),
+    route("projects/:projectSlug", "./routes/project-detail.jsx"),
     route("contact", "./routes/contact.jsx"),
     route("manufacturer-documents", "./routes/quality-documents.jsx"),
     route(":solution", "./routes/solution.jsx"),

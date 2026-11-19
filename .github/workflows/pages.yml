@@ -55,6 +55,9 @@ jobs:
           npm run test:intake
           npm run test:cylinders
           npm run test:navigation
+          npm run test:catalog
+          npm run test:projects
+          node scripts/generate-sitemap.mjs --check
           npm run typecheck
 
       - name: Build static site
@@ -62,6 +65,7 @@ jobs:
         run: |
           npm run build
           node scripts/check-water-cylinders.mjs --built
+          node scripts/check-projects.mjs
 
       - name: Upload artifact
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
