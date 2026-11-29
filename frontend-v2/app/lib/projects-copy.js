@@ -1,0 +1,33 @@
+const copy = {
+  ar: {
+    home: "الرئيسية", nav: "مشاريعنا", breadcrumb: "مسار الصفحة", eyebrow: "غولد على أرض الواقع",
+    title: "من مشاريع غولد.", intro: "صور من مواقع التنفيذ، وتفاصيل العمل في كل مشروع. استكشف المشاريع حسب الموقع أو نوع العمل.",
+    seoTitle: "مشاريع غولد | صور وتفاصيل من مواقع التنفيذ",
+    seoDescription: "تعرّف على مشاريع غولد من خلال صور التنفيذ ومواقع المشاريع وتفاصيل أنظمة التدفئة والمياه الساخنة.",
+    search: "ابحث بالمشروع أو الموقع", filter: "نوع العمل", all: "جميع الأعمال", count: "عدد المشاريع",
+    details: "تفاصيل المشروع", empty: "لا توجد مشاريع مطابقة.", emptyBody: "جرّب اسم موقع آخر أو أزل التصفية.",
+    reset: "عرض جميع المشاريع", preparing: "نعمل على تجهيز معرض المشاريع.", preparingBody: "ستجد هنا صورًا وتفاصيل من أعمال غولد بعد اكتمال مراجعتها.",
+    back: "العودة إلى المشاريع", location: "الموقع", work: "نوع العمل", completed: "تاريخ التنفيذ",
+    gallery: "صور المشروع", enlarge: "عرض الصورة", fullSize: "فتح الصورة بالحجم الكامل — تبويب جديد", close: "إغلاق الصورة", previous: "الصورة السابقة", next: "الصورة التالية",
+    image: "صورة", of: "من", overview: "عن المشروع", products: "منتجات مرتبطة بالمشروع",
+    ctaTitle: "لكل مشروع متطلباته.", ctaBody: "شاركنا موقع مشروعك ومساحته واحتياجك للتدفئة أو المياه الساخنة، لنتابع معك اختيار المنظومة.",
+    contact: "تحدث معنا عن مشروعك", missing: "هذا المشروع غير موجود.", missingBody: "يمكنك العودة إلى معرض المشاريع للاطلاع على الأعمال المتاحة.",
+    types: { "heat-pumps": "مضخات حرارية", "underfloor-heating": "تدفئة أرضية", "hot-water": "مياه ساخنة", "integrated-systems": "أنظمة متكاملة", other: "أعمال أخرى" },
+  },
+  en: {
+    home: "Home", nav: "Projects", breadcrumb: "Breadcrumb", eyebrow: "GOLD in practice",
+    title: "Projects by GOLD.", intro: "Installation photography and the work behind each project. Explore by location or type of work.",
+    seoTitle: "GOLD Projects | Installation Photos & Project Details",
+    seoDescription: "Explore GOLD projects through installation photography, project locations and details of heating and hot-water systems.",
+    search: "Search projects or locations", filter: "Type of work", all: "All work", count: "Projects",
+    details: "Project details", empty: "No matching projects.", emptyBody: "Try another location or remove the filter.",
+    reset: "Show all projects", preparing: "Our project gallery is being prepared.", preparingBody: "Installation photos and project details will appear here once their review is complete.",
+    back: "Back to projects", location: "Location", work: "Type of work", completed: "Installation date",
+    gallery: "Project photographs", enlarge: "View photograph", fullSize: "Open full-size photograph — new tab", close: "Close photograph", previous: "Previous photograph", next: "Next photograph",
+    image: "Photograph", of: "of", overview: "About the project", products: "Products related to this project",
+    ctaTitle: "Every project has its own requirements.", ctaBody: "Tell us your project location, approximate area and heating or hot-water needs. We will help you consider a suitable system.",
+    contact: "Discuss your project", missing: "This project was not found.", missingBody: "Return to the gallery to explore the available projects.",
+    types: { "heat-pumps": "Heat pumps", "underfloor-heating": "Underfloor heating", "hot-water": "Hot water", "integrated-systems": "Integrated systems", other: "Other work" },
+  },
+};
+export function projectsCopy(locale) { return copy[locale === "en" ? "en" : "ar"]; }

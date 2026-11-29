@@ -3301,15 +3301,15 @@ html[lang="ar"] .product-support-card h3 {
 
 /* Footer */
 .site-footer {
-  padding-block: clamp(4rem, 8vw, 7rem) 1.5rem;
+  padding-block: clamp(2.25rem, 4vw, 3.5rem) 1.25rem;
   background: var(--graphite);
   color: #fff;
 }
 
 .footer-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(160px, 0.45fr) minmax(260px, 0.7fr);
-  gap: clamp(2rem, 4vw, 4rem);
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr) minmax(0, .85fr);
+  gap: clamp(1.5rem, 3vw, 3rem);
 }
 
 .footer-brand {
@@ -3330,11 +3330,33 @@ html[lang="ar"] .product-support-card h3 {
   line-height: 1.6;
 }
 
-.footer-nav,
+.footer-nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(.75rem, 2vw, 2rem);
+}
+
+.footer-links,
 .footer-contact {
   display: grid;
   align-content: start;
-  gap: 0.8rem;
+  gap: 0.1rem;
+}
+
+.footer-links h3, .footer-contact-label {
+  font-size: 1rem;
+  font-weight: 700;
+  font-style: normal;
+  margin: 0 0 .45rem;
+  color: var(--gold-light);
+}
+
+.footer-links > a {
+  display: flex;
+  align-items: center;
+  min-block-size: 2.5rem;
+  line-height: 1.5;
 }
 
 .footer-nav a,
@@ -3432,7 +3454,7 @@ html[lang="ar"] .product-support-card h3 {
   display: flex;
   justify-content: space-between;
   gap: 2rem;
-  margin-block-start: 4rem;
+  margin-block-start: clamp(1.25rem, 2.2vw, 2rem);
   padding-block-start: 1.4rem;
   border-block-start: 1px solid rgba(255, 255, 255, 0.1);
   color: rgba(255, 255, 255, 0.4);
@@ -4025,9 +4047,13 @@ html[lang="ar"] .product-support-card h3 {
   }
 
   .footer-brand {
-    display: grid;
+    display: flex;
+    gap: 1rem;
     grid-column: auto;
   }
+
+  .footer-links > a { min-block-size: 44px; }
+  .footer-bottom { gap: .4rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

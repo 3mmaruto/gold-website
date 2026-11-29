@@ -13,6 +13,7 @@
     "underfloorHeating": "التدفئة الأرضية",
     "about": "من نحن",
     "products": "منتجاتنا",
+    "projects": "مشاريعنا",
     "contact": "تواصل معنا",
     "qualityDocuments": "الجودة والتوثيق",
     "languageLabel": "English",
@@ -80,6 +81,7 @@
         ]
       },
       { "id": "lab", "label": "مختبر غولد", "href": "https://lab.gold-group-hvac.com/lab?lang=ar" },
+      { "id": "projects", "label": "مشاريعنا", "path": "projects/" },
       { "id": "about", "label": "من نحن", "path": "about/" },
       { "id": "contact", "label": "تواصل معنا", "path": "contact/" }
     ]

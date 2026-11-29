@@ -4,6 +4,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import config from "../react-router.config.js";
 import { getWaterCylinder } from "../app/data/waterCylinders.js";
+import projects from "../app/data/projects.json" with { type: "json" };
+import { projectRoutes } from "../app/lib/project-contract.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (relativePath) => fs.readFile(path.join(root, relativePath), "utf8");
@@ -68,7 +70,8 @@ assert.equal(cylinder.detailSpecs.at(-1).value.en, "120 L: 7 bar · 200 L: 10 ba
 assert.match(cylinder.detailSpecsTitle.ar, /120.*200/);
 assert.match(cylinder.detailSpecsTitle.en, /120.*200/);
 assert.equal(cylinder.highlights.en.includes("Coil configuration"), false);
-const expectedRouteCount = 25 + 2 * catalog.products.filter((product) => !product.detailsPath).length;
+const expectedRouteCount = 25 + 2 * catalog.products.filter((product) => !product.detailsPath).length
+  + projectRoutes(projects).length;
 assert.equal(new Set(config.prerender).size, expectedRouteCount);
 assert.equal(config.prerender.length, expectedRouteCount, "no duplicate pre-render paths");
 assert.ok(config.prerender.every((route) => !retiredLabPath.test(route)), "no retired Lab pre-render path");
