@@ -45,6 +45,22 @@ async function key(element, name) {
 }
 
 for (const locale of ["ar", "en"]) {
+  test(`${locale}: footer groups company and technical links without losing destinations`, () => {
+    const container = document.createElement("div");
+    container.innerHTML = renderToString(tree(locale, SiteFooter));
+    const nav = container.querySelector("footer nav[aria-label]");
+    const [company, products] = nav.querySelectorAll(".footer-links");
+    assert.equal(nav.querySelectorAll("h3").length, 2);
+    assert.ok(company.querySelector(`a[href="/${locale}/projects/"]`));
+    assert.ok(company.querySelector(`a[href="/${locale}/manufacturer-documents/"]`));
+    assert.ok(products.querySelector("details > summary"));
+    assert.ok(products.querySelector(`details a[href="/${locale}/products/hot-water-cylinders/"]`));
+    assert.ok(products.querySelector(`a[href="https://lab.gold-group-hvac.com/lab?lang=${locale}"]`));
+    const hrefs = Array.from(nav.querySelectorAll("a"), link => link.getAttribute("href"));
+    assert.equal(new Set(hrefs).size, hrefs.length);
+    assert.ok(container.querySelector('address a[href^="tel:"]'));
+  });
+
   test(`${locale}: real same-tab Lab links are pre-rendered in desktop, mobile and footer`, () => {
     const container = document.createElement("div");
     container.innerHTML = renderToString(tree(locale)) + renderToString(tree(locale, SiteFooter));

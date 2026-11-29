@@ -1,4 +1,18 @@
-# Projects gallery — local implementation handoff
+# Projects gallery
+
+## 2026-11-29 public release candidate
+
+The bilingual portfolio now contains twelve installations. This update adds
+Al-Bara in Idlib and another documented installation in Arbin; it does not
+infer customer identity, commissioning dates, model or performance from the
+photographs. Each of the twelve projects has a stable Arabic and English URL.
+Both index pages, all 24 detail pages and the 67-URL sitemap are generated
+from the public, validated dataset. Original source files are not published.
+The global footer separates company links from products and solutions, while
+preserving direct contact links and the product catalogue. The historical
+implementation notes and counts below describe the earlier local build only.
+
+## 2026-11-19 implementation baseline
 
 Date: 2026-11-19. This change is a local release candidate, not a deployment.
 

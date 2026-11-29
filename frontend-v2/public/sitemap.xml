@@ -253,6 +253,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/" />
   </url>
   <url>
+    <loc>https://gold-group-hvac.com/ar/projects/idlib-al-bara/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/idlib-al-bara/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/idlib-al-bara/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/idlib-al-bara/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/ar/projects/arbin-rooftop-heat-pump/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/arbin-rooftop-heat-pump/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/arbin-rooftop-heat-pump/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/arbin-rooftop-heat-pump/" />
+  </url>
+  <url>
     <loc>https://gold-group-hvac.com/ar/projects/damascus-heat-pump-rooftop/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/damascus-heat-pump-rooftop/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/damascus-heat-pump-rooftop/" />
@@ -317,6 +329,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/projects/idlib-al-bara/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/idlib-al-bara/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/idlib-al-bara/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/idlib-al-bara/" />
+  </url>
+  <url>
+    <loc>https://gold-group-hvac.com/en/projects/arbin-rooftop-heat-pump/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gold-group-hvac.com/ar/projects/arbin-rooftop-heat-pump/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gold-group-hvac.com/en/projects/arbin-rooftop-heat-pump/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gold-group-hvac.com/ar/projects/arbin-rooftop-heat-pump/" />
   </url>
   <url>
     <loc>https://gold-group-hvac.com/en/projects/damascus-heat-pump-rooftop/</loc>

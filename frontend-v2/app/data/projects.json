@@ -3,6 +3,98 @@
   "mediaOrigin": "",
   "projects": [
     {
+      "id": "idlib-al-bara",
+      "slug": "idlib-al-bara",
+      "title": {
+        "ar": "مضخة حرارية في البارة",
+        "en": "Heat pump in Al-Bara"
+      },
+      "location": {
+        "ar": "البارة، جبل الزاوية، إدلب",
+        "en": "Al-Bara, Jabal al-Zawiya, Idlib"
+      },
+      "workType": "heat-pumps",
+      "summary": {
+        "ar": "نفّذت غولد هذا التركيب في قرية البارة بجبل الزاوية، إدلب.",
+        "en": "Gold installed this heat pump in Al-Bara, Jabal al-Zawiya, Idlib."
+      },
+      "description": {
+        "ar": [
+          "نفّذت غولد هذا التركيب في قرية البارة بجبل الزاوية، إدلب."
+        ],
+        "en": [
+          "Gold installed this heat pump in Al-Bara, Jabal al-Zawiya, Idlib."
+        ]
+      },
+      "completedAt": null,
+      "productSlugs": [],
+      "images": [
+        {
+          "base": "/media/projects/idlib-al-bara/photo-4e591346a7c8728e",
+          "fallback": "/media/projects/idlib-al-bara/photo-4e591346a7c8728e.jpg",
+          "width": 1280,
+          "height": 1280,
+          "widths": [
+            480,
+            960,
+            1280
+          ],
+          "alt": {
+            "ar": "واجهة وحدة غولد الخارجية في البارة",
+            "en": "Front of the Gold outdoor unit in Al-Bara"
+          },
+          "caption": null,
+          "cover": true
+        }
+      ]
+    },
+    {
+      "id": "arbin-rooftop-heat-pump",
+      "slug": "arbin-rooftop-heat-pump",
+      "title": {
+        "ar": "تركيب خارجي في عربين",
+        "en": "Outdoor heat pump in Arbin"
+      },
+      "location": {
+        "ar": "عربين، ريف دمشق",
+        "en": "Arbin, Rural Damascus"
+      },
+      "workType": "heat-pumps",
+      "summary": {
+        "ar": "ركّبت غولد هذه الوحدة الخارجية في عربين بريف دمشق.",
+        "en": "Gold installed this outdoor unit in Arbin, Rural Damascus."
+      },
+      "description": {
+        "ar": [
+          "ركّبت غولد هذه الوحدة الخارجية في عربين بريف دمشق."
+        ],
+        "en": [
+          "Gold installed this outdoor unit in Arbin, Rural Damascus."
+        ]
+      },
+      "completedAt": null,
+      "productSlugs": [],
+      "images": [
+        {
+          "base": "/media/projects/arbin-rooftop-heat-pump/photo-0b71d05a39248dee",
+          "fallback": "/media/projects/arbin-rooftop-heat-pump/photo-0b71d05a39248dee.jpg",
+          "width": 1080,
+          "height": 1080,
+          "widths": [
+            480,
+            960,
+            1080
+          ],
+          "alt": {
+            "ar": "وحدة المضخة الحرارية بجوار المبنى في عربين",
+            "en": "Outdoor heat pump beside the building in Arbin"
+          },
+          "caption": null,
+          "cover": true
+        }
+      ]
+    },
+    {
       "id": "damascus-heat-pump-rooftop",
       "slug": "damascus-heat-pump-rooftop",
       "title": {
@@ -15,15 +107,15 @@
       },
       "workType": "heat-pumps",
       "summary": {
-        "ar": "مضخة حرارية مع خزان مياه وتوصيلات خارجية، ضمن أحد أعمال غولد في دمشق.",
-        "en": "A heat pump, water tank and external pipework at a Gold installation in Damascus."
+        "ar": "مضخة حرارية مع خزان مياه ضمن مشروع لغولد في دمشق.",
+        "en": "A Gold heat-pump installation with water storage in Damascus."
       },
       "description": {
         "ar": [
-          "تُظهر صورة المشروع الوحدة الخارجية وخزان المياه والتوصيلات بينهما في موقع التنفيذ بدمشق."
+          "مضخة حرارية مع خزان مياه ضمن مشروع لغولد في دمشق."
         ],
         "en": [
-          "The project photograph shows the outdoor unit, water tank and connecting pipework at the installation site in Damascus."
+          "A Gold heat-pump installation with water storage in Damascus."
         ]
       },
       "completedAt": null,
@@ -63,15 +155,15 @@
       },
       "workType": "hot-water",
       "summary": {
-        "ar": "منظومة لتسخين المياه من أعمال غولد في دمشق، بواجهة تحكم مدمجة في الوحدة.",
-        "en": "A Gold hot-water system in Damascus with a control display integrated into the unit."
+        "ar": "نظام لتسخين المياه من تجهيزات غولد في دمشق.",
+        "en": "A Gold hot-water system installed in Damascus."
       },
       "description": {
         "ar": [
-          "لقطة من موقع المشروع تُظهر وحدة تسخين المياه وشاشة التحكم الخاصة بها."
+          "نظام لتسخين المياه من تجهيزات غولد في دمشق."
         ],
         "en": [
-          "A photograph from the project site showing the hot-water unit and its control display."
+          "A Gold hot-water system installed in Damascus."
         ]
       },
       "completedAt": null,
@@ -111,15 +203,15 @@
       },
       "workType": "heat-pumps",
       "summary": {
-        "ar": "وحدة غولد الخارجية وتوصيلاتها في أحد مواقع التنفيذ بحي الشريعة في حماة.",
-        "en": "A Gold outdoor unit and its pipework at an installation in Hama's Al-Sharia neighbourhood."
+        "ar": "تركيب مضخة حرارية من غولد في حيّ الشريعة بمدينة حماة.",
+        "en": "Gold heat-pump installation in the Al-Sharia neighbourhood of Hama."
       },
       "description": {
         "ar": [
-          "يوثق المشروع تركيب الوحدة الخارجية على قاعدة معدنية مع التوصيلات الظاهرة في موقع الشريعة بحماة."
+          "تركيب مضخة حرارية من غولد في حيّ الشريعة بمدينة حماة."
         ],
         "en": [
-          "The project photograph documents the outdoor unit on a metal support with its pipework at the Al-Sharia site in Hama."
+          "Gold heat-pump installation in the Al-Sharia neighbourhood of Hama."
         ]
       },
       "completedAt": null,
@@ -160,15 +252,15 @@
       },
       "workType": "heat-pumps",
       "summary": {
-        "ar": "تركيب وحدة غولد الخارجية في محردة، مع وعاء التمدد الظاهر خلف الوحدة.",
-        "en": "A Gold outdoor unit installed in Mhardeh, with an expansion vessel visible behind it."
+        "ar": "من أعمال غولد في محردة بمحافظة حماة: تركيب مضخة حرارية.",
+        "en": "Gold installed this heat pump in Mhardeh, Hama Governorate."
       },
       "description": {
         "ar": [
-          "تركيب وحدة غولد الخارجية في محردة، مع وعاء التمدد الظاهر خلف الوحدة."
+          "من أعمال غولد في محردة بمحافظة حماة: تركيب مضخة حرارية."
         ],
         "en": [
-          "A Gold outdoor unit installed in Mhardeh, with an expansion vessel visible behind it."
+          "Gold installed this heat pump in Mhardeh, Hama Governorate."
         ]
       },
       "completedAt": null,
@@ -208,15 +300,15 @@
       },
       "workType": "heat-pumps",
       "summary": {
-        "ar": "وحدة خارجية مع خزان وتوصيلات معزولة في حي الفيلات الحمراء بحماة.",
-        "en": "An outdoor unit, tank and insulated pipework in Hama's Al-Villat Al-Hamra neighbourhood."
+        "ar": "مشروع مضخة حرارية في حيّ الفيلات الحمراء بحماة.",
+        "en": "A heat-pump project in Al-Villat Al-Hamra, Hama."
       },
       "description": {
         "ar": [
-          "وحدة خارجية مع خزان وتوصيلات معزولة في حي الفيلات الحمراء بحماة."
+          "مشروع مضخة حرارية في حيّ الفيلات الحمراء بحماة."
         ],
         "en": [
-          "An outdoor unit, tank and insulated pipework in Hama's Al-Villat Al-Hamra neighbourhood."
+          "A heat-pump project in Al-Villat Al-Hamra, Hama."
         ]
       },
       "completedAt": null,
@@ -256,15 +348,15 @@
       },
       "workType": "heat-pumps",
       "summary": {
-        "ar": "تركيب مضخة حرارية على حامل معدني مع مجموعة التوصيلات في عربين.",
-        "en": "A heat pump on a metal support with connecting pipework in Arbin."
+        "ar": "أحد مشاريع المضخات الحرارية لغولد في عربين بريف دمشق.",
+        "en": "One of Gold’s heat-pump installations in Arbin, Rural Damascus."
       },
       "description": {
         "ar": [
-          "تركيب مضخة حرارية على حامل معدني مع مجموعة التوصيلات في عربين."
+          "أحد مشاريع المضخات الحرارية لغولد في عربين بريف دمشق."
         ],
         "en": [
-          "A heat pump on a metal support with connecting pipework in Arbin."
+          "One of Gold’s heat-pump installations in Arbin, Rural Damascus."
         ]
       },
       "completedAt": null,
@@ -304,15 +396,15 @@
       },
       "workType": "heat-pumps",
       "summary": {
-        "ar": "لقطة قريبة للوحدة الخارجية وقواعد تثبيتها في أحد مشاريع غولد بدمشق.",
-        "en": "A close view of the outdoor unit and its mounting feet at a Gold project in Damascus."
+        "ar": "تركيب وحدة مضخة حرارية خارجية من غولد في دمشق.",
+        "en": "An outdoor heat-pump installation by Gold in Damascus."
       },
       "description": {
         "ar": [
-          "لقطة قريبة للوحدة الخارجية وقواعد تثبيتها في أحد مشاريع غولد بدمشق."
+          "تركيب وحدة مضخة حرارية خارجية من غولد في دمشق."
         ],
         "en": [
-          "A close view of the outdoor unit and its mounting feet at a Gold project in Damascus."
+          "An outdoor heat-pump installation by Gold in Damascus."
         ]
       },
       "completedAt": null,
@@ -353,15 +445,15 @@
       },
       "workType": "heat-pumps",
       "summary": {
-        "ar": "مضخة حرارية مثبتة على حامل جداري ضمن أحد أعمال غولد في دوما.",
-        "en": "A wall-mounted heat pump at a Gold installation in Douma."
+        "ar": "ركّبت غولد مضخة حرارية في مدينة دوما بريف دمشق.",
+        "en": "Gold installed this heat pump in Douma, Rural Damascus."
       },
       "description": {
         "ar": [
-          "مضخة حرارية مثبتة على حامل جداري ضمن أحد أعمال غولد في دوما."
+          "ركّبت غولد مضخة حرارية في مدينة دوما بريف دمشق."
         ],
         "en": [
-          "A wall-mounted heat pump at a Gold installation in Douma."
+          "Gold installed this heat pump in Douma, Rural Damascus."
         ]
       },
       "completedAt": null,
@@ -402,15 +494,15 @@
       },
       "workType": "heat-pumps",
       "summary": {
-        "ar": "وحدة غولد بمروحتين، موثّقة في موقع التنفيذ بمعرة النعسان.",
-        "en": "A twin-fan Gold unit photographed at the installation site in Maarat Al-Naasan."
+        "ar": "تركيب مضخة حرارية في معرة النعسان بمحافظة إدلب.",
+        "en": "A heat-pump installation in Maarat Al-Naasan, Idlib Governorate."
       },
       "description": {
         "ar": [
-          "وحدة غولد بمروحتين، موثّقة في موقع التنفيذ بمعرة النعسان."
+          "تركيب مضخة حرارية في معرة النعسان بمحافظة إدلب."
         ],
         "en": [
-          "A twin-fan Gold unit photographed at the installation site in Maarat Al-Naasan."
+          "A heat-pump installation in Maarat Al-Naasan, Idlib Governorate."
         ]
       },
       "completedAt": null,
@@ -452,15 +544,15 @@
       },
       "workType": "heat-pumps",
       "summary": {
-        "ar": "مضخة حرارية على حامل معدني فوق خزان المياه مع التوصيلات، في مشروع بسرمدا.",
-        "en": "A heat pump on a metal support above a water tank, with connecting pipework, at a project in Sarmada."
+        "ar": "مشروع في سرمدا يضمّ مضخة حرارية وخزان مياه من تجهيزات غولد.",
+        "en": "A Gold installation in Sarmada combining a heat pump and water tank."
       },
       "description": {
         "ar": [
-          "مضخة حرارية على حامل معدني فوق خزان المياه مع التوصيلات، في مشروع بسرمدا."
+          "مشروع في سرمدا يضمّ مضخة حرارية وخزان مياه من تجهيزات غولد."
         ],
         "en": [
-          "A heat pump on a metal support above a water tank, with connecting pipework, at a project in Sarmada."
+          "A Gold installation in Sarmada combining a heat pump and water tank."
         ]
       },
       "completedAt": null,
