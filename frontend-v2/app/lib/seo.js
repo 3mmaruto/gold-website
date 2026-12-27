@@ -61,7 +61,7 @@ export function buildMeta(locale, page) {
   ];
 }
 
-export function buildLinks(locale, page) {
+export function buildLinks(locale, page = "home") {
   const safeLocale = isSupportedLocale(locale) ? locale : "ar";
   const otherLocale = oppositeLocale(safeLocale);
 
@@ -69,7 +69,7 @@ export function buildLinks(locale, page) {
     { rel: "canonical", href: absoluteUrl(safeLocale, page) },
     { rel: "alternate", hrefLang: safeLocale, href: absoluteUrl(safeLocale, page) },
     { rel: "alternate", hrefLang: otherLocale, href: absoluteUrl(otherLocale, page) },
-    { rel: "alternate", hrefLang: "x-default", href: `${productionOrigin}/` },
+    { rel: "alternate", hrefLang: "x-default", href: page === "home" ? `${productionOrigin}/` : absoluteUrl("ar", page) },
   ];
 }
 
@@ -119,7 +119,7 @@ export function buildProductLinks(locale, slug) {
     { rel: "canonical", href: productUrl(safeLocale, slug) },
     { rel: "alternate", hrefLang: safeLocale, href: productUrl(safeLocale, slug) },
     { rel: "alternate", hrefLang: otherLocale, href: productUrl(otherLocale, slug) },
-    { rel: "alternate", hrefLang: "x-default", href: `${productionOrigin}/` },
+    { rel: "alternate", hrefLang: "x-default", href: productUrl("ar", slug) },
   ];
 }
 
@@ -152,6 +152,7 @@ export function landingLinks() {
 export const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": `${productionOrigin}/#organization`,
   name: "Gold Group",
   alternateName: ["GOLD", "شركة غولد غروب"],
   url: `${productionOrigin}/`,
@@ -185,6 +186,7 @@ export function websiteJsonLd(locale) {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    publisher: { "@id": organizationJsonLd["@id"] },
     name: content.brand.companyName,
     alternateName: "GOLD",
     url: absoluteUrl(locale, "home"),

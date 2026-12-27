@@ -1151,12 +1151,14 @@ html[lang="ar"] .proof-item strong {
 }
 
 .solutions-preview-card {
+  --guide-icon-size: clamp(4.5rem, 9vw, 7.5rem);
   position: relative;
   display: grid;
   min-height: 460px;
   align-content: end;
   overflow: hidden;
   padding: clamp(1.6rem, 4vw, 3rem);
+  padding-block-start: calc(3rem + var(--guide-icon-size));
   border: 1px solid var(--line);
   border-radius: 30px;
   background: #fff;
@@ -1201,7 +1203,7 @@ html[lang="ar"] .proof-item strong {
   inset-block-start: 2.1rem;
   inset-inline-end: 2rem;
   color: var(--blue);
-  font-size: clamp(4.5rem, 9vw, 7.5rem);
+  font-size: var(--guide-icon-size);
   opacity: 0.74;
 }
 
@@ -1283,12 +1285,83 @@ html[lang="ar"] .solution-next-panel h2 {
   line-height: 1.4;
 }
 
-.solution-overview-copy > p:last-child,
+.solution-overview-copy > p:not(.eyebrow),
 .solution-series-intro > p:last-child,
 .solution-next-panel p {
   margin-block-start: 1.4rem;
   color: var(--muted);
   font-size: clamp(1rem, 1.5vw, 1.15rem);
+}
+
+.solution-overview-copy .eyebrow {
+  color: var(--gold-ink);
+}
+
+.solution-overview-copy > .button {
+  margin-block-start: 1.5rem;
+}
+
+.guide-link {
+  color: var(--gold-ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.24em;
+}
+
+.guide-link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.solution-series-intro .guide-link {
+  color: var(--gold-light);
+}
+
+.heating-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem clamp(2rem, 5vw, 5rem);
+  margin-block-start: clamp(3rem, 6vw, 5rem);
+}
+
+.heating-comparison > div {
+  border-block-start: 1px solid var(--line);
+  padding-block-start: 1.5rem;
+}
+
+.heating-comparison h2 {
+  color: var(--navy);
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  line-height: 1.4;
+  margin-block-end: 0.65rem;
+}
+
+.heating-comparison p {
+  color: var(--muted);
+}
+
+.heating-examples {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.heating-examples ul {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.heating-examples .guide-link,
+.project-overview .guide-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
 }
 
 .solution-overview-media,
@@ -3605,6 +3678,7 @@ html[lang="ar"] .product-support-card h3 {
 
   .system-layout,
   .solution-overview-grid,
+  .heating-comparison,
   .product-detail-hero-layout,
   .product-system-layout,
   .product-dimensions-layout,

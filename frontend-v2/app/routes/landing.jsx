@@ -1,7 +1,7 @@
 import BrandLogo from "../components/BrandLogo";
 import JsonLd from "../components/JsonLd";
 import ResponsivePicture from "../components/ResponsivePicture";
-import { landingLinks, landingMeta, productionOrigin } from "../lib/seo";
+import { landingLinks, landingMeta, organizationJsonLd, productionOrigin } from "../lib/seo";
 
 export const meta = landingMeta;
 export const links = landingLinks;
@@ -9,6 +9,7 @@ export const links = landingLinks;
 const landingWebsite = {
   "@context": "https://schema.org",
   "@type": "WebSite",
+  publisher: { "@id": organizationJsonLd["@id"] },
   name: "Gold Group",
   alternateName: ["GOLD", "غولد غروب"],
   url: `${productionOrigin}/`,

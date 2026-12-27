@@ -5,7 +5,7 @@ const origin = "https://gold-group-hvac.com";
 const rows = config.prerender.map((route) => {
   const page = route === "/" ? "" : route.replace(/^\/(ar|en)\//, "");
   const ar = origin + "/ar/" + page, en = origin + "/en/" + page;
-  const fallback = page.startsWith("projects/") ? ar : origin + "/";
+  const fallback = page ? ar : origin + "/";
   return `  <url>
     <loc>${origin}${route}</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="${ar}" />

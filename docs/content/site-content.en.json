@@ -105,7 +105,7 @@
     },
     "heatPumps": {
       "title": "Air-to-Water Heat Pumps in Syria | GOLD",
-      "description": "Learn how GOLD air-to-water heat pumps support heating, cooling and domestic hot water, and what matters when selecting a system in Syria."
+      "description": "Can you switch from heating oil to an air-to-water heat pump in Syria? Check your radiators, insulation and electricity supply, and compare costs for the same warmth."
     },
     "underfloorHeating": {
       "title": "Hydronic Underfloor Heating Systems in Syria | GOLD",
@@ -208,7 +208,7 @@
     },
     "cta": {
       "title": "Planning a heating or hot-water project?",
-      "body": "Share the building type, area and required water temperature. Our team will help identify the right system direction.",
+      "body": "Tell us where the project is, its approximate floor area and how you heat it now, or if you’re still fitting it out. You don’t need to know the water temperature.",
       "button": "Contact Gold Group"
     }
   },
@@ -281,11 +281,25 @@
     "heatPumps": {
       "slug": "heat-pumps",
       "eyebrow": "Air-to-water heat pumps",
-      "title": "A heat-pump system shaped around the building, water circuit and climate.",
-      "intro": "An air-to-water heat pump transfers energy from outdoor air into a building's water system. Correct selection connects the unit with the real heating and cooling loads, required water temperatures, emitters, circulation and controls.",
+      "title": "Can I stop using heating oil?",
+      "intro": "If your boiler heats water for radiators, you may be able to keep the pipework. An air-to-water heat pump uses electricity to move heat from outdoor air into that water. An assessment can show whether the pump alone will be enough or you’ll need backup on the coldest days.",
+      "preview": "Have an oil boiler or still planning your floors? Find out what it takes to heat your home with an air-to-water heat pump.",
       "overview": {
-        "title": "One platform for heating, cooling and hot water.",
-        "body": "Depending on the selected model and system design, a heat pump can supply space heating, chilled or cooled water, and domestic hot-water storage. The hydraulic circuit and controls determine how these applications operate together."
+        "title": "Can I keep my radiators?",
+        "body": "Your radiators may be enough if they can heat each room in winter at the water temperature the pump supplies. We check insulation and radiator sizes, as some rooms may need larger radiators. We also check electrical capacity and the hours when power is available.",
+        "floorPrompt": "Before you lay your floors, consider",
+        "floorLink": "hydronic underfloor heating",
+        "costTitle": "How do I compare costs?",
+        "costBody": "Pick a cold month. Compare what you paid for the oil you used with the estimated cost of running the heat pump for the same month, room temperatures and heating hours. Account for boiler efficiency, the cost of electricity during any hours on a generator and any backup heating.",
+        "comparisonTitle": "How does this differ from VRV or VRF?",
+        "comparisonBody": "Both approaches can use heat pump technology. Typical VRV or VRF systems circulate refrigerant to indoor units. An air-to-water system sends warm water to radiators or underfloor loops. Compare options based on your existing system, cooling needs and the rooms you want to control separately.",
+        "projectsTitle": "GOLD projects",
+        "assessment": "Request a home assessment",
+        "projects": {
+          "damascus-heat-pump-rooftop": "Heat pump and water tank in Damascus",
+          "arbin-rooftop-heat-pump": "Outdoor heat pump unit in Arbin, Rural Damascus"
+        },
+        "back": "Guide to air-to-water heat pumps"
       },
       "applicationsTitle": "Where the system can contribute",
       "applications": [
@@ -304,9 +318,9 @@
       ],
       "energyManagement": {
         "eyebrow": "Inverter energy management",
-        "title": "Power that follows demand, not fixed maximum-output operation.",
-        "body": "Full-inverter control raises output when heating demand is high, then progressively reduces compressor, fan and circulation speed as the system approaches its target temperature. Electrical input therefore varies within each model's operating range according to building load, outdoor conditions and required supply-water temperature instead of remaining fixed at one output level.",
-        "closing": "The result is smarter control of electrical input for the useful heat transferred into the building.",
+        "title": "What changes electricity use?",
+        "body": "Because the pump draws heat from outdoor air, it can deliver more heat to the water than the electrical energy it uses. Inverter models adjust compressor speed as demand changes, within each model’s limits. Outdoor and water temperatures also affect electricity use, so an inverter alone doesn’t guarantee a lower bill.",
+        "closing": "The emissions impact of using less heating oil depends on how the electricity is generated. Cleaner electricity makes a reduction more likely.",
         "steps": [
           {
             "title": "Respond to demand",
@@ -323,7 +337,8 @@
         ]
       },
       "seriesTitle": "GOLD heat-pump series",
-      "seriesBody": "The current GOLD range includes two air-to-water platforms. Exact performance depends on the selected model and operating conditions.",
+      "seriesBody": "These two series are examples from the GOLD catalogue. Performance depends on the model and operating conditions.",
+      "seriesLink": "Browse the product catalogue",
       "series": [
         {
           "title": "R290 high-temperature series",
@@ -334,8 +349,8 @@
           "body": "Models in 8, 12.5, 16 and 22 kW heating capacities, with outlet water up to 60 C and cabinet configuration varying by capacity."
         }
       ],
-      "factorsTitle": "Inputs used to frame the right selection",
-      "factorsIntro": "Capacity alone is not enough. A useful project review starts from the building and the operating conditions.",
+      "factorsTitle": "How do we select a heat pump?",
+      "factorsIntro": "These are the checks our team makes during an assessment. You don’t need to work them out before getting in touch.",
       "factors": [
         {
           "title": "Design heat load",
@@ -362,8 +377,8 @@
           "body": "Zones, sensors, operating priorities and the coordination of heating, cooling and hot water."
         }
       ],
-      "closingTitle": "The product and the water system must be selected together.",
-      "closingBody": "Gold Group can review the building type, area, location, required temperatures and distribution method to help define the appropriate next technical step.",
+      "closingTitle": "Request a home heating assessment",
+      "closingBody": "Start with your location and approximate floor area. In the optional notes, you can mention your oil boiler, radiators, electricity supply hours and approximate oil use if known. You don’t need to know the water temperature.",
       "primaryCta": "View heat-pump products",
       "secondaryCta": "Discuss a project"
     },
@@ -372,9 +387,11 @@
       "eyebrow": "Hydronic underfloor heating",
       "title": "Low-temperature comfort begins below the finished floor.",
       "intro": "Hydronic underfloor heating circulates warm water through pipe loops embedded within the floor construction. The large active surface can distribute heat evenly when the building load, insulation, layout, flow and controls are designed as one system.",
+      "preview": "Before laying your floors, see how warm water circulates beneath them and how to choose a heat source.",
       "overview": {
-        "title": "A water-based heating system, not only a pipe layout.",
-        "body": "The floor build-up becomes the heat emitter. Pipe spacing, circuit lengths, water temperature, floor finish and room-by-room demand influence the final layout and operating response."
+        "title": "About to lay your floors?",
+        "body": "Before you fix the floor layers in place, talk to us about insulation, available floor depth and your chosen finish. These details and each room’s heating needs help determine pipe spacing and loop lengths.",
+        "contact": "Ask us before laying the floor"
       },
       "planningProcess": {
         "eyebrow": "From plan to installation",
@@ -413,6 +430,7 @@
       ],
       "seriesTitle": "Integration with a heat pump",
       "seriesBody": "Underfloor heating can be a strong match for an air-to-water heat pump because it generally works with lower supply-water temperatures than many traditional emitters. The heat pump, buffer strategy, circulation and controls still need to be selected around the actual project.",
+      "seriesLink": "How does an air-to-water heat pump work?",
       "series": [
         {
           "title": "Steady water temperature",
@@ -451,8 +469,8 @@
           "body": "Manifolds, actuators, thermostats, sensors and circulation logic coordinate individual areas."
         }
       ],
-      "closingTitle": "Begin with the building plan and heating load.",
-      "closingBody": "Share the project location, floor plans, construction, insulation and intended heat source so the system direction can be reviewed before equipment and pipe quantities are finalized.",
+      "closingTitle": "Plan your heating before laying the floor",
+      "closingBody": "Tell us your project location, approximate floor area and how far along you are. We can discuss the technical details with you later.",
       "primaryCta": "View system products",
       "secondaryCta": "Discuss underfloor heating"
     }
