@@ -52,7 +52,7 @@ Every locale page needs:
 - unique localized meta description;
 - absolute canonical URL;
 - reciprocal `hreflang="ar"` and `hreflang="en"` links;
-- `hreflang="x-default"` pointing to `/`;
+- `hreflang="x-default"` pointing to `/` for the language landing and both homepages; for every internal page, use the Arabic equivalent of the same content in both HTML and the sitemap;
 - localized Open Graph title, description, URL, locale, and image;
 - `html lang` and `dir` values;
 - crawlable text links between language versions.

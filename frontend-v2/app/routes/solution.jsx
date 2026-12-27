@@ -9,7 +9,7 @@ import {
   FiThermometer,
   FiWind,
 } from "react-icons/fi";
-import { Navigate } from "react-router";
+import { Link, Navigate } from "react-router";
 import Button from "../components/Button";
 import CtaPanel from "../components/CtaPanel";
 import JsonLd from "../components/JsonLd";
@@ -18,6 +18,7 @@ import ResponsivePicture from "../components/ResponsivePicture";
 import SeoLinks from "../components/SeoLinks";
 import Section from "../components/Section";
 import { getContent } from "../lib/content";
+import { projectPath } from "../lib/project-contract.js";
 import { breadcrumbsJsonLd, buildMeta } from "../lib/seo";
 
 const solutionMap = {
@@ -34,6 +35,32 @@ const planningAsset = {
   height: 1086,
   widths: [480, 768, 1200],
 };
+
+function HeatingComparison({ overview, locale }) {
+  return (
+    <div className="container heating-comparison">
+      <div>
+        <h2>{overview.costTitle}</h2>
+        <p>{overview.costBody}</p>
+      </div>
+      <div>
+        <h2>{overview.comparisonTitle}</h2>
+        <p>{overview.comparisonBody}</p>
+      </div>
+      <div className="heating-examples">
+        <div>
+          <h2>{overview.projectsTitle}</h2>
+          <ul>
+            {Object.entries(overview.projects).map(([slug, title]) => (
+              <li key={slug}><Link className="guide-link" to={projectPath(locale, slug)}>{title}</Link></li>
+            ))}
+          </ul>
+        </div>
+        <Button to={`/${locale}/contact/`} variant="dark">{overview.assessment}</Button>
+      </div>
+    </div>
+  );
+}
 
 function PlanningProcess({ content }) {
   if (!content) return null;
@@ -143,6 +170,14 @@ export default function SolutionPage({ params }) {
             <p className="eyebrow">GOLD · SYSTEM GUIDE</p>
             <h2>{solution.overview.title}</h2>
             <p>{solution.overview.body}</p>
+            {isHeatPump ? (
+              <p>
+                {solution.overview.floorPrompt}{" "}
+                <Link className="guide-link" to={`/${locale}/underfloor-heating/`}>{solution.overview.floorLink}</Link>.
+              </p>
+            ) : (
+              <Button to={`/${locale}/contact/`} variant="dark">{solution.overview.contact}</Button>
+            )}
           </div>
           {isHeatPump ? (
             <div className="solution-overview-media" data-reveal>
@@ -170,6 +205,7 @@ export default function SolutionPage({ params }) {
             </div>
           )}
         </div>
+        {isHeatPump && <HeatingComparison overview={solution.overview} locale={locale} />}
       </section>
 
       <PlanningProcess content={solution.planningProcess} />
@@ -197,7 +233,12 @@ export default function SolutionPage({ params }) {
           <div className="solution-series-intro" data-reveal>
             <p className="eyebrow">{solution.eyebrow}</p>
             <h2>{solution.seriesTitle}</h2>
-            <p>{solution.seriesBody}</p>
+            <p>
+              {solution.seriesBody}{" "}
+              <Link className="guide-link" to={`/${locale}/${isHeatPump ? "products" : "heat-pumps"}/`}>
+                {solution.seriesLink}
+              </Link>
+            </p>
           </div>
           <div className="solution-series-list">
             {solution.series.map((item, index) => (
@@ -236,7 +277,7 @@ export default function SolutionPage({ params }) {
           <div><p className="eyebrow">GOLD GROUP</p><h2>{solution.closingTitle}</h2><p>{solution.closingBody}</p></div>
           <div className="solution-next-actions">
             <Button to={`/${locale}/products/`} variant="light">{solution.primaryCta}</Button>
-            <Button to={`/${locale}/contact/`} variant="ghost">{solution.secondaryCta}</Button>
+            <Button to={`/${locale}/contact/`} variant="dark">{solution.secondaryCta}</Button>
           </div>
         </div>
       </section>

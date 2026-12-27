@@ -6,9 +6,11 @@ import { projectPath } from "../lib/project-contract.js";
 import { projectsCopy } from "../lib/projects-copy.js";
 import { projectLinks, projectsJsonLd } from "../lib/projects-seo.js";
 import { getCatalogProduct } from "../lib/catalog";
+import { getContent } from "../lib/content";
 
 export default function ProjectProfile({ project, locale }) {
   const copy = projectsCopy(locale);
+  const guide = getContent(locale).solutions.heatPumps.overview;
   const { state } = useLocation();
   // Navigation context is a query only: never accept arbitrary destinations.
   const saved = typeof state?.projectsSearch === "string" && state.projectsSearch.startsWith("?") ? state.projectsSearch : "";
@@ -37,7 +39,12 @@ export default function ProjectProfile({ project, locale }) {
         <ProjectPhotos images={project.images} locale={locale} />
         <section className="project-overview">
           <h2>{copy.overview}</h2>
-          <div>{project.description.map((paragraph, index) => <p key={index}>{paragraph}</p>)}</div>
+          <div>
+            {project.description.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+            {Object.hasOwn(guide.projects, project.slug) && (
+              <Link className="guide-link" to={`/${locale}/heat-pumps/`}>{guide.back}</Link>
+            )}
+          </div>
         </section>
         {products.length ? <section className="project-related">
           <h2>{copy.products}</h2>

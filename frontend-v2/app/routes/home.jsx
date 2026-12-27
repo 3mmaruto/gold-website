@@ -150,8 +150,8 @@ export default function HomePage({ params }) {
           <article className="solutions-preview-card solutions-preview-card--heat-pump" data-reveal>
             <span>01</span>
             <FiWind aria-hidden="true" />
-            <h3>{content.solutions.heatPumps.eyebrow}</h3>
-            <p>{content.solutions.heatPumps.overview.body}</p>
+            <h3>{content.solutions.heatPumps.title}</h3>
+            <p>{content.solutions.heatPumps.preview}</p>
             <Button to={`/${locale}/heat-pumps/`} variant="dark">
               {content.home.solutions.heatPumpsCta}
             </Button>
@@ -160,7 +160,7 @@ export default function HomePage({ params }) {
             <span>02</span>
             <FiLayers aria-hidden="true" />
             <h3>{content.solutions.underfloorHeating.eyebrow}</h3>
-            <p>{content.solutions.underfloorHeating.overview.body}</p>
+            <p>{content.solutions.underfloorHeating.preview}</p>
             <Button to={`/${locale}/underfloor-heating/`} variant="dark">
               {content.home.solutions.underfloorHeatingCta}
             </Button>
