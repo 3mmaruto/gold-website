@@ -183,13 +183,15 @@ export default function SolutionPage({ params }) {
             <div className="solution-overview-media" data-reveal>
               <ResponsivePicture
                 source={{
-                  base: "/media/products/generated/gold-heat-pump-r290-80c-series-v1",
-                  fallback: "/media/products/generated/gold-heat-pump-r290-80c-series-v1.png",
+                  base: "/media/products/generated/gold-heat-pump-r32-60c-single-fan-v1",
+                  fallback: "/media/products/generated/gold-heat-pump-r32-60c-single-fan-v1.png",
                   width: 1448,
                   height: 1086,
                   widths: [480, 768, 1200],
                 }}
-                alt={locale === "ar" ? "مضخة غولد الحرارية هواء إلى ماء" : "GOLD air-to-water heat pump"}
+                alt={locale === "ar"
+                  ? "مضخة حرارية هواء إلى ماء بمروحة واحدة، وعلى واجهتها شعار غولد وملصقات الجهاز"
+                  : "Single-fan air-to-water heat pump with the GOLD logo and product labels on the front"}
                 className="solution-overview-picture"
                 imgClassName="solution-overview-image"
                 sizes="(max-width: 820px) 100vw, 52vw"
